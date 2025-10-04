@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - EventraX</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>EventraX</h1>
+    <p class="tagline">Register for Event</p>
+  </header>
+
+  <main>
+    <form method="post" class="form-card">
+      <label>Your Name</label>
+      <input type="text" name="name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <button type="submit" class="btn btn-success">Register</button>
+      <a href="/" class="btn btn-secondary">Back</a>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 EventraX</p>
+  </footer>
+</body>
+</html>

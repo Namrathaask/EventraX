@@ -1,0 +1,106 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #4a90e2, #007bff);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+header .tagline {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Main Section */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* Event Cards */
+.event-list {
+  display: grid;
+  gap: 20px;
+}
+.event-card {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.event-card h3 {
+  margin: 0;
+  color: #007bff;
+}
+.event-card .date {
+  font-size: 0.9rem;
+  color: #555;
+}
+.event-card .desc {
+  margin: 10px 0;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.btn:hover {
+  background: #0056b3;
+}
+.btn-success {
+  background: #28a745;
+}
+.btn-success:hover {
+  background: #1e7e34;
+}
+.btn-secondary {
+  background: #6c757d;
+}
+.btn-secondary:hover {
+  background: #545b62;
+}
+
+/* Forms */
+.form-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.form-card input,
+.form-card textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px;
+  font-size: 0.8rem;
+  background: #f0f0f0;
+  color: #555;
+}
